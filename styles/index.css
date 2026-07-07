@@ -1,0 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Wanted+Sans:wght@400;500;600;700&display=swap');
+@import '@make-kits/guvi-design-system/style.css';
+@import './tailwind.css';
+@import './theme.css';
